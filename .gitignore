@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Runtime / Local data
+logs/
+cache/
+data/
+backup/
+*.log
+*.mp3
+*.tmp
+
+# Secrets & personal config (keep template safe if sharing)
+.env
+config.json
+
+# OS
+Thumbs.db
+.DS_Store
